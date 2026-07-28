@@ -28,3 +28,17 @@ python ExpenseTracker.py
 
 ## Version
 This repository contains **v1** of the Student Budget Tracker project.
+
+## Screenshots
+
+### Login Screen
+![Login Screen](login-screen.png)
+
+### Main Dashboard
+![Main Dashboard](main-dashboard.png)
+
+### Usage Graph
+![Usage Graph](usage-graph.png)
+
+### About Screen
+![About Screen](about-screen.png)
