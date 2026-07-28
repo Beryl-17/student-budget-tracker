@@ -38,7 +38,7 @@ This repository contains **v1** of the Student Budget Tracker project.
 ![Main Dashboard](main-dashboard.png)
 
 ### Usage Graph
-![Usage Graph](usage-graph.png)
+![Usage Graph](history-graph.png)
 
 ### About Screen
-![About Screen](about-screen.png)
+![About Screen](about-window.png)
